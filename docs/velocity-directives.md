@@ -192,7 +192,7 @@ An argument count other than 1 or 2 is logged as an error, and the directive wri
 ```
 
 URL-decodes `$content` using `$encoding` (any name from the
-[IANA Charset Registry](https://www.iana.org/assignments/character-sets/character-sets.xhtml)). Both arguments are
+[IANA Charset Registry](https://www.iana.org/assignments/character-sets)). Both arguments are
 required — there is no default encoding. When `$encoding` contains `jis` (case-insensitive, matching names such as
 `Shift_JIS`), the value is decoded through an intermediate ISO-8859-1 round trip, which is the usual workaround for
 the JDK's URL codec with Japanese encodings.
@@ -258,7 +258,7 @@ and thrown as an unchecked `RuntimeException`.
 ```
 
 URL-encodes `$content` using `$encoding` (any name from the
-[IANA Charset Registry](https://www.iana.org/assignments/character-sets/character-sets.xhtml)). Both arguments are
+[IANA Charset Registry](https://www.iana.org/assignments/character-sets)). Both arguments are
 required. The `jis` special case and the error behavior are the same as [`#decodeUrl`](#decodeurl): a wrong
 argument count or an unsupported encoding is logged and the message is written into the output, not thrown.
 
