@@ -63,7 +63,7 @@ jobs:
 
       - name: "Build and test"
         if: steps.changed.outputs.relevant == 'true'
-        uses: netcracker/qubership-workflow-hub/actions/maven-snapshot-deploy@2ce06b6025299e677e945f75bd627b13e6b82e49 # v3.2.0
+        uses: netcracker/qubership-workflow-hub/actions/maven-snapshot-deploy@4db2f6be38c74391f8206c813febc187f2b7afeb # v3.3.0
         with:
           java-version: "21"
           # "verify", not "deploy": this only builds and runs tests. Passing an empty
